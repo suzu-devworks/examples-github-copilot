@@ -1,7 +1,5 @@
 globs:
-  - "**/*.md"
-
-ignores:
+  - '**/*.md'
 
 gitignore: true
 

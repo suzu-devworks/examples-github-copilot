@@ -15,7 +15,7 @@
 
 - `readme-examples`: A skill for generating example code snippets for README files based on the repository's codebase.
 
-- `add-dotnet-framework-badge`: A skill for adding or updating a README .NET Framework badge using shields.io
+- `dotnet-framework-badge`: A skill for adding or updating a README .NET Framework badge using shields.io
   dynamic XML by reading `LatestFramework` from `src/Directory.Build.props`.
 
 ## How to Use These Skills

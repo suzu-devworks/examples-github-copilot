@@ -1,7 +1,7 @@
 ---
 name: markdown-quality
 description: |
-  Keep Markdown files consistently formatted and lint-free. Run the formatter and markdown lint after creating or editing Markdown files. 
+  Keep Markdown files consistently formatted and lint-free. Run the formatter and markdown lint after creating or editing Markdown files.
   Use when creating a new Markdown file, editing an existing Markdown file, or checking Markdown quality.
 ---
 
@@ -9,44 +9,29 @@ description: |
 
 Apply this workflow whenever you create or modify Markdown files.
 
-## General
+## Workflow
 
-Prefer repository-defined scripts or tasks when they are readily available.
+If the repository provides a separate Markdown formatter, run it before linting. Do not run it twice if the lint task
+already includes formatting.
 
-Do not spend time searching for alternative formatting or linting commands.
+1. Run the repository's Markdown lint task if one is available, using automatic fixes if supported.
+2. If no lint task is available, run the bundled script from the repository root, passing the Markdown files or
+   quoted globs to check:
 
-## Formatting
+   ```bash
+   /path/to/markdown-quality/scripts/format-md.sh --fix "path/to/file.md"
+   ```
 
-If the repository provides a Markdown formatter, run it after editing.
+   Replace `/path/to/markdown-quality` with the skill's actual directory. The script runs `markdownlint-cli2`
+   and may download it if necessary.
+3. Fix remaining issues when possible and rerun the relevant formatter or linter to verify the changes.
+   Report any issues that cannot be fixed and any command failures.
 
-Prefer existing repository scripts or tasks over invoking formatter commands directly.
+For MD013 line-length warnings, prefer breaking lines at punctuation or between words while preserving the rendered
+meaning. Do not break Markdown syntax, links, or other content where a line break would change the result.
 
-Do not introduce unrelated formatting changes.
-
-## Linting
-
-Only run `markdownlint-cli2` when the repository root contains either:
-
-- `.markdownlint-cli2.yaml`
-- `.markdownlint-cli2.jsonc`
-
-Prefer an existing repository script or task that invokes `markdownlint-cli2`.
-
-Otherwise, use:
-
-```bash
-npx -y markdownlint-cli2 "**/*.md"
-```
-
-If supported, automatically fix issues:
-
-```bash
-npx markdownlint-cli2 --fix "**/*.md"
-```
-
-Run the linter again until no automatically fixable issues remain.
-
-Do not use `markdownlint-cli`.
+Limit formatting and linting to the relevant files when supported, and review automatic changes to ensure consistent
+formatting and avoid unrelated modifications. Do not use `markdownlint-cli`.
 
 ## Preserve Meaning
 
@@ -60,12 +45,3 @@ Avoid unnecessary modifications to:
 - links
 - code blocks
 - reference definitions
-
-## Final Check
-
-Before completing the task:
-
-1. Ensure formatting is consistent.
-2. Ensure Markdown lint passes.
-3. Review automatic formatting changes.
-4. Report any remaining issues that require manual intervention.

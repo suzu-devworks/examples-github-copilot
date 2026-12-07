@@ -1,6 +1,8 @@
 ---
-name: add-dotnet-framework-badge
-description: "Add or update a README .NET Framework badge using shields.io dynamic XML by reading LatestFramework from src/Directory.Build.props. Use when asked to add a .NET badge, framework badge, or shields dynamic XML badge."
+name: dotnet-framework-badge
+description: |
+  Add or update a README .NET Framework badge using shields.io dynamic XML by reading LatestFramework from src/Directory.Build.props. 
+  Use when asked to add a .NET badge, framework badge, or shields dynamic XML badge.
 ---
 
 # Add .NET Framework Badge

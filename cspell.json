@@ -1,9 +1,10 @@
 {
   "version": "0.2",
   "ignorePaths": [
-    ".devcontainer",
+    ".agents/",
+    ".devcontainer/",
     ".editorconfig",
-    ".git",
+    ".git/",
     ".gitattributes",
     ".github",
     ".gitignore",
@@ -14,7 +15,8 @@
   "dictionaries": [],
   "words": [
     "devworks",
-    "suzu"
+    "suzu",
+    "thardparty"
   ],
   "ignoreWords": [],
   "import": []

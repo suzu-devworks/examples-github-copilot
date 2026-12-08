@@ -1,5 +1,8 @@
 #!/bin/sh
 
+# Run markdownlint-cli2 using the local pnpm installation when available,
+# or download it with pnpm dlx or npx.
+
 if [ "$#" -eq 0 ]; then
   echo "Usage: $0 [--fix] <markdown-file-or-glob> [...]" >&2
   exit 2

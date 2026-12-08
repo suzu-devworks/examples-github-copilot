@@ -3,6 +3,9 @@ globs:
 
 gitignore: true
 
+ignores:
+  - '.agents/**/*.md'
+
 config:
   default: true
 

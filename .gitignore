@@ -15,10 +15,4 @@ logs
 !.vscode/launch.json
 !.vscode/extensions.json
 !.vscode/*.code-snippets
-!.vscode/cspell.json
 !.vscode/mcp.json
-
-## agents files
-.agents/
-.github/
-!.github/dependabot.yml

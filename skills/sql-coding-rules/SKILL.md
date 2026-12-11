@@ -18,6 +18,11 @@ description: |
 
 Keep changes focused on the requested SQL. Do not reformat unrelated statements only for stylistic consistency.
 
+## Naming
+
+- Use plural names for tables.
+- Name functions and procedures with a verb followed by the object of the action, as in other programming languages.
+
 ## Formatting
 
 When the project provides no style rule:

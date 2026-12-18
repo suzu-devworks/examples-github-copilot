@@ -19,11 +19,12 @@ already includes formatting.
    quoted globs to check:
 
    ```bash
-   /path/to/markdown-quality/scripts/format-md.sh --fix "path/to/file.md"
+   sh /path/to/markdown-quality/scripts/format-md.sh --fix "path/to/file.md"
    ```
 
-   Replace `/path/to/markdown-quality` with the skill's actual directory. The script runs `markdownlint-cli2`
-   and may download it if necessary.
+   Replace `/path/to/markdown-quality` with the skill's actual directory. Invoke the script with `sh` because
+   installation may remove its executable permission. The script runs `markdownlint-cli2` and may download it
+   if necessary.
 3. Fix remaining issues when possible and rerun the relevant formatter or linter to verify the changes.
    Report any issues that cannot be fixed and any command failures.
 

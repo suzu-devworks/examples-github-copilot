@@ -17,9 +17,10 @@
 
 - `dotnet-framework-badge`: A skill for adding or updating a README .NET Framework badge using shields.io
   dynamic XML by reading `LatestFramework` from `src/Directory.Build.props`.
+- `sql-coding-rules`: A skill for enforcing SQL coding standards and best practices in a repository.
 
 ## How to Use These Skills
 
 ```bash
-gh skills install suzu-devworks/examples-github-copilot <skill-name> --scope user
+gh skills install suzu-devworks/examples-github-copilot --agent github-copilot
 ```
